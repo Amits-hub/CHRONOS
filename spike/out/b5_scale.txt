@@ -1,0 +1,38 @@
+
+==============================================================================
+B5  CLAUSE-LEVEL CHANGE BETWEEN CONSECUTIVE VERSIONS
+==============================================================================
+sections sampled        : 122  (>= 3 versions each)
+consecutive pairs       : 497
+clause keys compared    : 10181
+pairs where the file path changed (rename): 40
+
+bucket           count   % of keys
+identical         9066      89.05%
+cosmetic            44       0.43%
+reworded           304       2.99%
+added              506       4.97%
+removed            261       2.56%
+
+per title:
+title    pairs     keys  identical   cosmetic   reworded      added    removed
+01          65      684     75.73%      0.73%     10.38%      7.60%      5.56%
+17         304     7364     93.36%      0.10%      1.28%      3.08%      2.19%
+34         128     2133     78.43%      1.50%      6.52%     10.64%      2.91%
+
+distribution ACROSS PAIRS of '% identical' (each pair one observation):
+  min 0.0  p25 100.0  median 100.0  p75 100.0  p95 100.0  max 100.0
+  pairs that were 100% identical at clause level: 384 / 497
+
+editorial-note churn ('Link to an amendment published at ...' appears/disappears): pairs affected per title: {'01': 16, '17': 21, '34': 35}
+
+==============================================================================
+B6  CLAUSE LENGTH IN WHITESPACE TOKENS (newest sampled version)
+==============================================================================
+title         n   min  median     p95     max    mean
+01          275     1      32     124     255    44.6
+17          995     1      32     130     430    45.5
+34          624     1      26      85     342    35.1
+ALL        1894     1      30     116     430    41.9
+
+wrote C:\Users\manmi\OneDrive\Desktop\CHRONOS\spike\out\b5_scale.tsv and C:\Users\manmi\OneDrive\Desktop\CHRONOS\spike\out\b5_scale.sections.tsv

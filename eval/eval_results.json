@@ -1,0 +1,3116 @@
+{
+  "generated_at": "2026-10-03T17:07:37.520570+00:00",
+  "top_k": 5,
+  "mode": "keyword",
+  "embedder": "HashingEmbeddingProvider",
+  "case_count": 26,
+  "summary": {
+    "chronos_avg_hallucination_rate": 0.0,
+    "standard_avg_hallucination_rate": 0.44423076923076926,
+    "chronos_avg_precision_at_k": 0.22307692307692312,
+    "standard_avg_precision_at_k": 0.18653846153846157
+  },
+  "methods": {
+    "chronos": {
+      "avg_leakage_rate": 0.0,
+      "avg_hit_at_k": 1.0,
+      "avg_reciprocal_rank": 0.968,
+      "avg_valid_hits_returned": 4.846153846153846,
+      "avg_wrong_era_rate": 0.0,
+      "avg_key_precision_at_k": 0.22307692307692312,
+      "avg_latency_ms": 4.122692307692308
+    },
+    "standard": {
+      "avg_leakage_rate": 0.44423076923076926,
+      "avg_hit_at_k": 0.96,
+      "avg_reciprocal_rank": 0.76,
+      "avg_valid_hits_returned": 2.769230769230769,
+      "avg_wrong_era_rate": 0.008333333333333333,
+      "avg_key_precision_at_k": 0.18653846153846157,
+      "avg_latency_ms": 3.721538461538462
+    },
+    "post_filter": {
+      "avg_leakage_rate": 0.0,
+      "avg_hit_at_k": 0.96,
+      "avg_reciprocal_rank": 0.96,
+      "avg_valid_hits_returned": 2.769230769230769,
+      "avg_wrong_era_rate": 0.0,
+      "avg_key_precision_at_k": 0.4256410256410256,
+      "avg_latency_ms": 3.460769230769231
+    },
+    "soft_rerank": {
+      "avg_leakage_rate": 0.11346153846153847,
+      "avg_hit_at_k": 1.0,
+      "avg_reciprocal_rank": 0.98,
+      "avg_valid_hits_returned": 4.423076923076923,
+      "avg_wrong_era_rate": 0.008333333333333333,
+      "avg_key_precision_at_k": 0.19423076923076926,
+      "avg_latency_ms": 4.729230769230769
+    }
+  },
+  "cases": [
+    {
+      "case_id": "pre_paper_distribution",
+      "as_of": "2018-06-01",
+      "query": "Copies of the daily Federal Register in paper or microfiche",
+      "chronos_hits": 5,
+      "standard_hits": 5,
+      "chronos_hallucination_rate": 0.0,
+      "standard_hallucination_rate": 0.4,
+      "chronos_precision_at_k": 0.2,
+      "standard_precision_at_k": 0.2,
+      "chronos_keys": [
+        "01:12.1:a::1",
+        "01:12.1:e::1",
+        "01:12.1:a.5::1",
+        "01:12.1:a.1::1",
+        "01:12.1:d::1"
+      ],
+      "standard_keys": [
+        "01:12.1:a::1",
+        "01:12.1:c.3::1",
+        "01:12.1:g::1",
+        "01:12.1:e::1",
+        "01:12.1:a.5::1"
+      ],
+      "results": {
+        "chronos": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 16.71,
+          "clause_keys": [
+            "01:12.1:a::1",
+            "01:12.1:e::1",
+            "01:12.1:a.5::1",
+            "01:12.1:a.1::1",
+            "01:12.1:d::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "standard": {
+          "hits": 5,
+          "leakage_rate": 0.4,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 3.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 5.4,
+          "clause_keys": [
+            "01:12.1:a::1",
+            "01:12.1:c.3::1",
+            "01:12.1:g::1",
+            "01:12.1:e::1",
+            "01:12.1:a.5::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            false,
+            false,
+            true,
+            true
+          ]
+        },
+        "post_filter": {
+          "hits": 3,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 3.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.3333333333333333,
+          "latency_ms": 3.96,
+          "clause_keys": [
+            "01:12.1:a::1",
+            "01:12.1:e::1",
+            "01:12.1:a.5::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true
+          ]
+        },
+        "soft_rerank": {
+          "hits": 5,
+          "leakage_rate": 0.4,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 3.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 5.11,
+          "clause_keys": [
+            "01:12.1:a::1",
+            "01:12.1:e::1",
+            "01:12.1:c.3::1",
+            "01:12.1:g::1",
+            "01:12.1:a.5::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            false,
+            false,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "post_online_register",
+      "as_of": "2023-01-01",
+      "query": "Federal Register officially maintained online Government Publishing Office",
+      "chronos_hits": 5,
+      "standard_hits": 5,
+      "chronos_hallucination_rate": 0.0,
+      "standard_hallucination_rate": 0.4,
+      "chronos_precision_at_k": 0.2,
+      "standard_precision_at_k": 0.2,
+      "chronos_keys": [
+        "01:12.1:a::1",
+        "01:12.1:c.1::1",
+        "01:12.1:g::1",
+        "01:12.1:b.1::1",
+        "01:12.1:f::1"
+      ],
+      "standard_keys": [
+        "01:12.1:a::1",
+        "01:12.1:c.1::1",
+        "01:12.1:a.5::1",
+        "01:12.1:g::1",
+        "01:12.1:e::1"
+      ],
+      "results": {
+        "chronos": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 3.78,
+          "clause_keys": [
+            "01:12.1:a::1",
+            "01:12.1:c.1::1",
+            "01:12.1:g::1",
+            "01:12.1:b.1::1",
+            "01:12.1:f::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "standard": {
+          "hits": 5,
+          "leakage_rate": 0.4,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 3.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 3.57,
+          "clause_keys": [
+            "01:12.1:a::1",
+            "01:12.1:c.1::1",
+            "01:12.1:a.5::1",
+            "01:12.1:g::1",
+            "01:12.1:e::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            false,
+            true,
+            false
+          ]
+        },
+        "post_filter": {
+          "hits": 3,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 3.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.3333333333333333,
+          "latency_ms": 3.78,
+          "clause_keys": [
+            "01:12.1:a::1",
+            "01:12.1:c.1::1",
+            "01:12.1:g::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true
+          ]
+        },
+        "soft_rerank": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 6.03,
+          "clause_keys": [
+            "01:12.1:a::1",
+            "01:12.1:c.1::1",
+            "01:12.1:g::1",
+            "01:12.1:b.1::1",
+            "01:12.1:f::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "pre_members_of_congress",
+      "as_of": "2019-01-15",
+      "query": "Members of Congress copies of each daily issue Federal Register",
+      "chronos_hits": 5,
+      "standard_hits": 5,
+      "chronos_hallucination_rate": 0.0,
+      "standard_hallucination_rate": 0.4,
+      "chronos_precision_at_k": 0.2,
+      "standard_precision_at_k": 0.2,
+      "chronos_keys": [
+        "01:12.1:a.1::1",
+        "01:12.1:a::1",
+        "01:12.1:d::1",
+        "01:12.1:e::1",
+        "01:12.1:a.5::1"
+      ],
+      "standard_keys": [
+        "01:12.1:c.3::1",
+        "01:12.1:a.1::1",
+        "01:12.1:a::1",
+        "01:12.1:f::1",
+        "01:12.1:d::1"
+      ],
+      "results": {
+        "chronos": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": null,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 3.9,
+          "clause_keys": [
+            "01:12.1:a.1::1",
+            "01:12.1:a::1",
+            "01:12.1:d::1",
+            "01:12.1:e::1",
+            "01:12.1:a.5::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "standard": {
+          "hits": 5,
+          "leakage_rate": 0.4,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 0.5,
+          "valid_hits_returned": 3.0,
+          "wrong_era_rate": null,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 3.87,
+          "clause_keys": [
+            "01:12.1:c.3::1",
+            "01:12.1:a.1::1",
+            "01:12.1:a::1",
+            "01:12.1:f::1",
+            "01:12.1:d::1"
+          ],
+          "valid_on_as_of": [
+            false,
+            true,
+            true,
+            false,
+            true
+          ]
+        },
+        "post_filter": {
+          "hits": 3,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 3.0,
+          "wrong_era_rate": null,
+          "key_precision_at_k": 0.3333333333333333,
+          "latency_ms": 3.48,
+          "clause_keys": [
+            "01:12.1:a.1::1",
+            "01:12.1:a::1",
+            "01:12.1:d::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true
+          ]
+        },
+        "soft_rerank": {
+          "hits": 5,
+          "leakage_rate": 0.4,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 0.5,
+          "valid_hits_returned": 3.0,
+          "wrong_era_rate": null,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 4.4,
+          "clause_keys": [
+            "01:12.1:c.3::1",
+            "01:12.1:a.1::1",
+            "01:12.1:a::1",
+            "01:12.1:d::1",
+            "01:12.1:f::1"
+          ],
+          "valid_on_as_of": [
+            false,
+            true,
+            true,
+            true,
+            false
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "post_subscription_requests",
+      "as_of": "2022-12-01",
+      "query": "Requests for subscriptions to the Federal Register may be made",
+      "chronos_hits": 5,
+      "standard_hits": 5,
+      "chronos_hallucination_rate": 0.0,
+      "standard_hallucination_rate": 0.4,
+      "chronos_precision_at_k": 0.2,
+      "standard_precision_at_k": 0.2,
+      "chronos_keys": [
+        "01:12.1:b::1",
+        "01:12.1:d.1::1",
+        "01:12.1:e.1::1",
+        "01:12.1:e.2::1",
+        "01:12.1:g::1"
+      ],
+      "standard_keys": [
+        "01:12.1:b::1",
+        "01:12.1:d.1::1",
+        "01:12.1:b.1::1",
+        "01:12.1:a.5::1",
+        "01:12.1:e.1::1"
+      ],
+      "results": {
+        "chronos": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 3.7,
+          "clause_keys": [
+            "01:12.1:b::1",
+            "01:12.1:d.1::1",
+            "01:12.1:e.1::1",
+            "01:12.1:e.2::1",
+            "01:12.1:g::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "standard": {
+          "hits": 5,
+          "leakage_rate": 0.4,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 3.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 3.9,
+          "clause_keys": [
+            "01:12.1:b::1",
+            "01:12.1:d.1::1",
+            "01:12.1:b.1::1",
+            "01:12.1:a.5::1",
+            "01:12.1:e.1::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            false,
+            false,
+            true
+          ]
+        },
+        "post_filter": {
+          "hits": 3,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 3.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.3333333333333333,
+          "latency_ms": 3.62,
+          "clause_keys": [
+            "01:12.1:b::1",
+            "01:12.1:d.1::1",
+            "01:12.1:e.1::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true
+          ]
+        },
+        "soft_rerank": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 4.44,
+          "clause_keys": [
+            "01:12.1:b::1",
+            "01:12.1:d.1::1",
+            "01:12.1:e.1::1",
+            "01:12.1:e.2::1",
+            "01:12.1:g::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "post_subscription_expiry",
+      "as_of": "2023-06-01",
+      "query": "official subscription requests will expire at the end of each calendar year",
+      "chronos_hits": 5,
+      "standard_hits": 5,
+      "chronos_hallucination_rate": 0.0,
+      "standard_hallucination_rate": 0.0,
+      "chronos_precision_at_k": 0.2,
+      "standard_precision_at_k": 0.2,
+      "chronos_keys": [
+        "01:12.1:b.2.ii::1",
+        "01:12.1:b.2::1",
+        "01:12.1:c::1",
+        "01:12.1:b.2.iii::1",
+        "01:12.1:c.1::1"
+      ],
+      "standard_keys": [
+        "01:12.1:b.2.ii::1",
+        "01:12.1:b.2::1",
+        "01:12.1:c::1",
+        "01:12.1:c.1::1",
+        "01:12.1:b.2.iii::1"
+      ],
+      "results": {
+        "chronos": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": null,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 3.35,
+          "clause_keys": [
+            "01:12.1:b.2.ii::1",
+            "01:12.1:b.2::1",
+            "01:12.1:c::1",
+            "01:12.1:b.2.iii::1",
+            "01:12.1:c.1::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "standard": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": null,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 3.34,
+          "clause_keys": [
+            "01:12.1:b.2.ii::1",
+            "01:12.1:b.2::1",
+            "01:12.1:c::1",
+            "01:12.1:c.1::1",
+            "01:12.1:b.2.iii::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "post_filter": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": null,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 3.48,
+          "clause_keys": [
+            "01:12.1:b.2.ii::1",
+            "01:12.1:b.2::1",
+            "01:12.1:c::1",
+            "01:12.1:c.1::1",
+            "01:12.1:b.2.iii::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "soft_rerank": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": null,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 6.01,
+          "clause_keys": [
+            "01:12.1:b.2.ii::1",
+            "01:12.1:b.2::1",
+            "01:12.1:c::1",
+            "01:12.1:b.2.iii::1",
+            "01:12.1:c.1::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "pre_excludes_future_leaf",
+      "as_of": "2020-03-01",
+      "query": "Will not automatically continue into a new calendar year",
+      "chronos_hits": 5,
+      "standard_hits": 5,
+      "chronos_hallucination_rate": 0.0,
+      "standard_hallucination_rate": 1.0,
+      "chronos_precision_at_k": 0.0,
+      "standard_precision_at_k": 0.0,
+      "chronos_keys": [
+        "01:12.1:a.1::1",
+        "01:12.1:a.2::1",
+        "01:12.1:a.3::1",
+        "01:12.1:a.4::1",
+        "01:12.1:a.5::1"
+      ],
+      "standard_keys": [
+        "01:12.1:b.2.iii::1",
+        "01:12.1:b.2.ii::1",
+        "01:12.1:e.3::1",
+        "01:12.1:d.2::1",
+        "01:12.1:c::1"
+      ],
+      "results": {
+        "chronos": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": null,
+          "reciprocal_rank": null,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.0,
+          "latency_ms": 4.91,
+          "clause_keys": [
+            "01:12.1:a.1::1",
+            "01:12.1:a.2::1",
+            "01:12.1:a.3::1",
+            "01:12.1:a.4::1",
+            "01:12.1:a.5::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "standard": {
+          "hits": 5,
+          "leakage_rate": 1.0,
+          "hit_at_k": null,
+          "reciprocal_rank": null,
+          "valid_hits_returned": 0.0,
+          "wrong_era_rate": 0.2,
+          "key_precision_at_k": 0.0,
+          "latency_ms": 2.98,
+          "clause_keys": [
+            "01:12.1:b.2.iii::1",
+            "01:12.1:b.2.ii::1",
+            "01:12.1:e.3::1",
+            "01:12.1:d.2::1",
+            "01:12.1:c::1"
+          ],
+          "valid_on_as_of": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "post_filter": {
+          "hits": 0,
+          "leakage_rate": 0.0,
+          "hit_at_k": null,
+          "reciprocal_rank": null,
+          "valid_hits_returned": 0.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 1.0,
+          "latency_ms": 2.76,
+          "clause_keys": [],
+          "valid_on_as_of": []
+        },
+        "soft_rerank": {
+          "hits": 5,
+          "leakage_rate": 1.0,
+          "hit_at_k": null,
+          "reciprocal_rank": null,
+          "valid_hits_returned": 0.0,
+          "wrong_era_rate": 0.2,
+          "key_precision_at_k": 0.0,
+          "latency_ms": 3.72,
+          "clause_keys": [
+            "01:12.1:b.2.iii::1",
+            "01:12.1:b.2.ii::1",
+            "01:12.1:b.2.i::1",
+            "01:12.1:d.2::1",
+            "01:12.1:e.3::1"
+          ],
+          "valid_on_as_of": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "gen_new_01:12.1:a::1_2022-05-04",
+      "as_of": "2022-05-05",
+      "query": "issued under authority Administrative Committee officially maintained online",
+      "chronos_hits": 1,
+      "standard_hits": 4,
+      "chronos_hallucination_rate": 0.0,
+      "standard_hallucination_rate": 0.75,
+      "chronos_precision_at_k": 1.0,
+      "standard_precision_at_k": 0.25,
+      "chronos_keys": [
+        "01:12.1:a::1"
+      ],
+      "standard_keys": [
+        "01:12.1:a::1",
+        "01:12.1:a.4::1",
+        "01:12.1:a.2::1",
+        "01:12.1:a.5::1"
+      ],
+      "results": {
+        "chronos": {
+          "hits": 1,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 1.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 1.0,
+          "latency_ms": 3.13,
+          "clause_keys": [
+            "01:12.1:a::1"
+          ],
+          "valid_on_as_of": [
+            true
+          ]
+        },
+        "standard": {
+          "hits": 4,
+          "leakage_rate": 0.75,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 1.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.25,
+          "latency_ms": 2.92,
+          "clause_keys": [
+            "01:12.1:a::1",
+            "01:12.1:a.4::1",
+            "01:12.1:a.2::1",
+            "01:12.1:a.5::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            false,
+            false,
+            false
+          ]
+        },
+        "post_filter": {
+          "hits": 1,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 1.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 1.0,
+          "latency_ms": 2.88,
+          "clause_keys": [
+            "01:12.1:a::1"
+          ],
+          "valid_on_as_of": [
+            true
+          ]
+        },
+        "soft_rerank": {
+          "hits": 4,
+          "leakage_rate": 0.75,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 1.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.25,
+          "latency_ms": 2.75,
+          "clause_keys": [
+            "01:12.1:a::1",
+            "01:12.1:a.4::1",
+            "01:12.1:a.2::1",
+            "01:12.1:a.5::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            false,
+            false,
+            false
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "gen_old_01:12.1:a::1_2015-12-18",
+      "as_of": "2015-12-19",
+      "query": "Copies daily paper microfiche form shall made following",
+      "chronos_hits": 5,
+      "standard_hits": 5,
+      "chronos_hallucination_rate": 0.0,
+      "standard_hallucination_rate": 0.6,
+      "chronos_precision_at_k": 0.2,
+      "standard_precision_at_k": 0.2,
+      "chronos_keys": [
+        "01:12.1:a::1",
+        "01:12.1:a.1::1",
+        "01:12.1:a.2::1",
+        "01:12.1:a.3::1",
+        "01:12.1:a.4::1"
+      ],
+      "standard_keys": [
+        "01:12.1:a::1",
+        "01:12.1:b::1",
+        "01:12.1:a.1::1",
+        "01:12.1:f::1",
+        "01:12.1:d.2::1"
+      ],
+      "results": {
+        "chronos": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 3.22,
+          "clause_keys": [
+            "01:12.1:a::1",
+            "01:12.1:a.1::1",
+            "01:12.1:a.2::1",
+            "01:12.1:a.3::1",
+            "01:12.1:a.4::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "standard": {
+          "hits": 5,
+          "leakage_rate": 0.6,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 2.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 3.05,
+          "clause_keys": [
+            "01:12.1:a::1",
+            "01:12.1:b::1",
+            "01:12.1:a.1::1",
+            "01:12.1:f::1",
+            "01:12.1:d.2::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ]
+        },
+        "post_filter": {
+          "hits": 2,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 2.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.5,
+          "latency_ms": 3.34,
+          "clause_keys": [
+            "01:12.1:a::1",
+            "01:12.1:a.1::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true
+          ]
+        },
+        "soft_rerank": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 4.51,
+          "clause_keys": [
+            "01:12.1:a::1",
+            "01:12.1:a.1::1",
+            "01:12.1:c.2::1",
+            "01:12.1:a.2::1",
+            "01:12.1:a.3::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "gen_new_01:12.1:b::1_2022-05-04",
+      "as_of": "2022-05-05",
+      "query": "Requests subscriptions Federal Register may made",
+      "chronos_hits": 5,
+      "standard_hits": 5,
+      "chronos_hallucination_rate": 0.0,
+      "standard_hallucination_rate": 0.4,
+      "chronos_precision_at_k": 0.2,
+      "standard_precision_at_k": 0.2,
+      "chronos_keys": [
+        "01:12.1:b::1",
+        "01:12.1:d.1::1",
+        "01:12.1:e.1::1",
+        "01:12.1:e.2::1",
+        "01:12.1:g::1"
+      ],
+      "standard_keys": [
+        "01:12.1:b::1",
+        "01:12.1:d.1::1",
+        "01:12.1:b.1::1",
+        "01:12.1:a.5::1",
+        "01:12.1:e.1::1"
+      ],
+      "results": {
+        "chronos": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 4.4,
+          "clause_keys": [
+            "01:12.1:b::1",
+            "01:12.1:d.1::1",
+            "01:12.1:e.1::1",
+            "01:12.1:e.2::1",
+            "01:12.1:g::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "standard": {
+          "hits": 5,
+          "leakage_rate": 0.4,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 3.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 4.75,
+          "clause_keys": [
+            "01:12.1:b::1",
+            "01:12.1:d.1::1",
+            "01:12.1:b.1::1",
+            "01:12.1:a.5::1",
+            "01:12.1:e.1::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            false,
+            false,
+            true
+          ]
+        },
+        "post_filter": {
+          "hits": 3,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 3.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.3333333333333333,
+          "latency_ms": 3.97,
+          "clause_keys": [
+            "01:12.1:b::1",
+            "01:12.1:d.1::1",
+            "01:12.1:e.1::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true
+          ]
+        },
+        "soft_rerank": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 6.36,
+          "clause_keys": [
+            "01:12.1:b::1",
+            "01:12.1:d.1::1",
+            "01:12.1:e.1::1",
+            "01:12.1:e.2::1",
+            "01:12.1:g::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "gen_old_01:12.1:b::1_2015-12-18",
+      "as_of": "2015-12-19",
+      "query": "Requisitions quantity overruns specific issues paid agency are",
+      "chronos_hits": 5,
+      "standard_hits": 5,
+      "chronos_hallucination_rate": 0.0,
+      "standard_hallucination_rate": 0.6,
+      "chronos_precision_at_k": 0.2,
+      "standard_precision_at_k": 0.2,
+      "chronos_keys": [
+        "01:12.1:b::1",
+        "01:12.1:c::1",
+        "01:12.1:b.1::1",
+        "01:12.1:d::1",
+        "01:12.1:c.3::1"
+      ],
+      "standard_keys": [
+        "01:12.1:d::1",
+        "01:12.1:b::1",
+        "01:12.1:e::1",
+        "01:12.1:c::1",
+        "01:12.1:d.1::1"
+      ],
+      "results": {
+        "chronos": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 3.22,
+          "clause_keys": [
+            "01:12.1:b::1",
+            "01:12.1:c::1",
+            "01:12.1:b.1::1",
+            "01:12.1:d::1",
+            "01:12.1:c.3::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "standard": {
+          "hits": 5,
+          "leakage_rate": 0.6,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 0.5,
+          "valid_hits_returned": 2.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 3.26,
+          "clause_keys": [
+            "01:12.1:d::1",
+            "01:12.1:b::1",
+            "01:12.1:e::1",
+            "01:12.1:c::1",
+            "01:12.1:d.1::1"
+          ],
+          "valid_on_as_of": [
+            false,
+            true,
+            false,
+            true,
+            false
+          ]
+        },
+        "post_filter": {
+          "hits": 2,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 2.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.5,
+          "latency_ms": 3.27,
+          "clause_keys": [
+            "01:12.1:b::1",
+            "01:12.1:c::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true
+          ]
+        },
+        "soft_rerank": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 3.99,
+          "clause_keys": [
+            "01:12.1:b::1",
+            "01:12.1:c::1",
+            "01:12.1:b.1::1",
+            "01:12.1:d::1",
+            "01:12.1:c.3::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "gen_new_01:12.1:b.1::1_2022-05-04",
+      "as_of": "2022-05-05",
+      "query": "Requests from Member Congress other office United States",
+      "chronos_hits": 5,
+      "standard_hits": 5,
+      "chronos_hallucination_rate": 0.0,
+      "standard_hallucination_rate": 0.6,
+      "chronos_precision_at_k": 0.2,
+      "standard_precision_at_k": 0.2,
+      "chronos_keys": [
+        "01:12.1:b.1::1",
+        "01:12.1:e.3::1",
+        "01:12.1:a::1",
+        "01:12.1:b::1",
+        "01:12.1:b.2::1"
+      ],
+      "standard_keys": [
+        "01:12.1:b.1::1",
+        "01:12.1:a.1::1",
+        "01:12.1:a.4::1",
+        "01:12.1:a.5::1",
+        "01:12.1:e.3::1"
+      ],
+      "results": {
+        "chronos": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 3.24,
+          "clause_keys": [
+            "01:12.1:b.1::1",
+            "01:12.1:e.3::1",
+            "01:12.1:a::1",
+            "01:12.1:b::1",
+            "01:12.1:b.2::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "standard": {
+          "hits": 5,
+          "leakage_rate": 0.6,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 2.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 2.89,
+          "clause_keys": [
+            "01:12.1:b.1::1",
+            "01:12.1:a.1::1",
+            "01:12.1:a.4::1",
+            "01:12.1:a.5::1",
+            "01:12.1:e.3::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            false,
+            false,
+            false,
+            true
+          ]
+        },
+        "post_filter": {
+          "hits": 2,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 2.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.5,
+          "latency_ms": 3.62,
+          "clause_keys": [
+            "01:12.1:b.1::1",
+            "01:12.1:e.3::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true
+          ]
+        },
+        "soft_rerank": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 4.06,
+          "clause_keys": [
+            "01:12.1:b.1::1",
+            "01:12.1:e.3::1",
+            "01:12.1:b.2::1",
+            "01:12.1:d.2::1",
+            "01:12.1:a::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "gen_old_01:12.1:b.1::1_2015-12-18",
+      "as_of": "2015-12-19",
+      "query": "meet its needs special distribution Federal Register substantial",
+      "chronos_hits": 5,
+      "standard_hits": 5,
+      "chronos_hallucination_rate": 0.0,
+      "standard_hallucination_rate": 0.4,
+      "chronos_precision_at_k": 0.2,
+      "standard_precision_at_k": 0.2,
+      "chronos_keys": [
+        "01:12.1:b.1::1",
+        "01:12.1:e::1",
+        "01:12.1:a.5::1",
+        "01:12.1:c.1::1",
+        "01:12.1:a.3::1"
+      ],
+      "standard_keys": [
+        "01:12.1:d.1::1",
+        "01:12.1:b.1::1",
+        "01:12.1:g::1",
+        "01:12.1:e::1",
+        "01:12.1:a.5::1"
+      ],
+      "results": {
+        "chronos": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 2.95,
+          "clause_keys": [
+            "01:12.1:b.1::1",
+            "01:12.1:e::1",
+            "01:12.1:a.5::1",
+            "01:12.1:c.1::1",
+            "01:12.1:a.3::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "standard": {
+          "hits": 5,
+          "leakage_rate": 0.4,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 0.5,
+          "valid_hits_returned": 3.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 2.87,
+          "clause_keys": [
+            "01:12.1:d.1::1",
+            "01:12.1:b.1::1",
+            "01:12.1:g::1",
+            "01:12.1:e::1",
+            "01:12.1:a.5::1"
+          ],
+          "valid_on_as_of": [
+            false,
+            true,
+            false,
+            true,
+            true
+          ]
+        },
+        "post_filter": {
+          "hits": 3,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 3.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.3333333333333333,
+          "latency_ms": 2.96,
+          "clause_keys": [
+            "01:12.1:b.1::1",
+            "01:12.1:e::1",
+            "01:12.1:a.5::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true
+          ]
+        },
+        "soft_rerank": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 4.55,
+          "clause_keys": [
+            "01:12.1:b.1::1",
+            "01:12.1:e::1",
+            "01:12.1:a.5::1",
+            "01:12.1:c.1::1",
+            "01:12.1:a.3::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "gen_new_01:12.1:b.2::1_2022-05-04",
+      "as_of": "2022-05-05",
+      "query": "Official subscription requests",
+      "chronos_hits": 5,
+      "standard_hits": 5,
+      "chronos_hallucination_rate": 0.0,
+      "standard_hallucination_rate": 0.2,
+      "chronos_precision_at_k": 0.2,
+      "standard_precision_at_k": 0.2,
+      "chronos_keys": [
+        "01:12.1:b.2::1",
+        "01:12.1:c::1",
+        "01:12.1:c.1::1",
+        "01:12.1:b::1",
+        "01:12.1:b.1::1"
+      ],
+      "standard_keys": [
+        "01:12.1:b.2::1",
+        "01:12.1:c::1",
+        "01:12.1:c.1::1",
+        "01:12.1:b::1",
+        "01:12.1:a.3::1"
+      ],
+      "results": {
+        "chronos": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 4.53,
+          "clause_keys": [
+            "01:12.1:b.2::1",
+            "01:12.1:c::1",
+            "01:12.1:c.1::1",
+            "01:12.1:b::1",
+            "01:12.1:b.1::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "standard": {
+          "hits": 5,
+          "leakage_rate": 0.2,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 4.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 4.29,
+          "clause_keys": [
+            "01:12.1:b.2::1",
+            "01:12.1:c::1",
+            "01:12.1:c.1::1",
+            "01:12.1:b::1",
+            "01:12.1:a.3::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        },
+        "post_filter": {
+          "hits": 4,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 4.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.25,
+          "latency_ms": 2.75,
+          "clause_keys": [
+            "01:12.1:b.2::1",
+            "01:12.1:c::1",
+            "01:12.1:c.1::1",
+            "01:12.1:b::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "soft_rerank": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 6.39,
+          "clause_keys": [
+            "01:12.1:b.2::1",
+            "01:12.1:c::1",
+            "01:12.1:c.1::1",
+            "01:12.1:b::1",
+            "01:12.1:b.1::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "gen_old_01:12.1:b.2::1_2015-12-18",
+      "as_of": "2015-12-19",
+      "query": "advance printing and binding requisition Standard Form must",
+      "chronos_hits": 5,
+      "standard_hits": 5,
+      "chronos_hallucination_rate": 0.0,
+      "standard_hallucination_rate": 0.6,
+      "chronos_precision_at_k": 0.2,
+      "standard_precision_at_k": 0.2,
+      "chronos_keys": [
+        "01:12.1:b.2::1",
+        "01:12.1:c.3::1",
+        "01:12.1:c.2::1",
+        "01:12.1:a::1",
+        "01:12.1:a.1::1"
+      ],
+      "standard_keys": [
+        "01:12.1:d.2::1",
+        "01:12.1:b.2::1",
+        "01:12.1:e.3::1",
+        "01:12.1:c.3::1",
+        "01:12.1:e.2::1"
+      ],
+      "results": {
+        "chronos": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 3.74,
+          "clause_keys": [
+            "01:12.1:b.2::1",
+            "01:12.1:c.3::1",
+            "01:12.1:c.2::1",
+            "01:12.1:a::1",
+            "01:12.1:a.1::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "standard": {
+          "hits": 5,
+          "leakage_rate": 0.6,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 0.5,
+          "valid_hits_returned": 2.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 3.54,
+          "clause_keys": [
+            "01:12.1:d.2::1",
+            "01:12.1:b.2::1",
+            "01:12.1:e.3::1",
+            "01:12.1:c.3::1",
+            "01:12.1:e.2::1"
+          ],
+          "valid_on_as_of": [
+            false,
+            true,
+            false,
+            true,
+            false
+          ]
+        },
+        "post_filter": {
+          "hits": 2,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 2.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.5,
+          "latency_ms": 3.49,
+          "clause_keys": [
+            "01:12.1:b.2::1",
+            "01:12.1:c.3::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true
+          ]
+        },
+        "soft_rerank": {
+          "hits": 5,
+          "leakage_rate": 0.2,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 4.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 4.08,
+          "clause_keys": [
+            "01:12.1:b.2::1",
+            "01:12.1:c.3::1",
+            "01:12.1:c.2::1",
+            "01:12.1:d.2::1",
+            "01:12.1:a.1::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            false,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "gen_new_01:12.1:c::1_2022-05-04",
+      "as_of": "2022-05-05",
+      "query": "Notifications regarding procedures requesting official copies specific print",
+      "chronos_hits": 5,
+      "standard_hits": 5,
+      "chronos_hallucination_rate": 0.0,
+      "standard_hallucination_rate": 0.8,
+      "chronos_precision_at_k": 0.2,
+      "standard_precision_at_k": 0.2,
+      "chronos_keys": [
+        "01:12.1:c::1",
+        "01:12.1:f::1",
+        "01:12.1:b.2::1",
+        "01:12.1:d.1::1",
+        "01:12.1:e.3::1"
+      ],
+      "standard_keys": [
+        "01:12.1:c::1",
+        "01:12.1:a.3::1",
+        "01:12.1:a.2::1",
+        "01:12.1:a.5::1",
+        "01:12.1:a.4::1"
+      ],
+      "results": {
+        "chronos": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 3.11,
+          "clause_keys": [
+            "01:12.1:c::1",
+            "01:12.1:f::1",
+            "01:12.1:b.2::1",
+            "01:12.1:d.1::1",
+            "01:12.1:e.3::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "standard": {
+          "hits": 5,
+          "leakage_rate": 0.8,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 1.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 3.1,
+          "clause_keys": [
+            "01:12.1:c::1",
+            "01:12.1:a.3::1",
+            "01:12.1:a.2::1",
+            "01:12.1:a.5::1",
+            "01:12.1:a.4::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "post_filter": {
+          "hits": 1,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 1.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 1.0,
+          "latency_ms": 3.3,
+          "clause_keys": [
+            "01:12.1:c::1"
+          ],
+          "valid_on_as_of": [
+            true
+          ]
+        },
+        "soft_rerank": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 4.9,
+          "clause_keys": [
+            "01:12.1:c::1",
+            "01:12.1:f::1",
+            "01:12.1:b.2::1",
+            "01:12.1:d.1::1",
+            "01:12.1:e.3::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "gen_old_01:12.1:c::1_2015-12-18",
+      "as_of": "2015-12-19",
+      "query": "Requisitions quantity overruns separate part paid the agency",
+      "chronos_hits": 5,
+      "standard_hits": 5,
+      "chronos_hallucination_rate": 0.0,
+      "standard_hallucination_rate": 0.6,
+      "chronos_precision_at_k": 0.2,
+      "standard_precision_at_k": 0.2,
+      "chronos_keys": [
+        "01:12.1:c::1",
+        "01:12.1:b::1",
+        "01:12.1:c.3::1",
+        "01:12.1:c.1::1",
+        "01:12.1:b.1::1"
+      ],
+      "standard_keys": [
+        "01:12.1:e::1",
+        "01:12.1:c::1",
+        "01:12.1:d::1",
+        "01:12.1:b::1",
+        "01:12.1:e.3::1"
+      ],
+      "results": {
+        "chronos": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 3.25,
+          "clause_keys": [
+            "01:12.1:c::1",
+            "01:12.1:b::1",
+            "01:12.1:c.3::1",
+            "01:12.1:c.1::1",
+            "01:12.1:b.1::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "standard": {
+          "hits": 5,
+          "leakage_rate": 0.6,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 0.5,
+          "valid_hits_returned": 2.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 5.13,
+          "clause_keys": [
+            "01:12.1:e::1",
+            "01:12.1:c::1",
+            "01:12.1:d::1",
+            "01:12.1:b::1",
+            "01:12.1:e.3::1"
+          ],
+          "valid_on_as_of": [
+            false,
+            true,
+            false,
+            true,
+            false
+          ]
+        },
+        "post_filter": {
+          "hits": 2,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 2.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.5,
+          "latency_ms": 4.24,
+          "clause_keys": [
+            "01:12.1:c::1",
+            "01:12.1:b::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true
+          ]
+        },
+        "soft_rerank": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 5.55,
+          "clause_keys": [
+            "01:12.1:c::1",
+            "01:12.1:b::1",
+            "01:12.1:c.3::1",
+            "01:12.1:c.1::1",
+            "01:12.1:b.1::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "gen_new_01:12.1:c.1::1_2022-05-04",
+      "as_of": "2022-05-05",
+      "query": "Government Publishing Office website dedicated official subscriptions",
+      "chronos_hits": 5,
+      "standard_hits": 5,
+      "chronos_hallucination_rate": 0.0,
+      "standard_hallucination_rate": 0.0,
+      "chronos_precision_at_k": 0.2,
+      "standard_precision_at_k": 0.2,
+      "chronos_keys": [
+        "01:12.1:c.1::1",
+        "01:12.1:b.1::1",
+        "01:12.1:a::1",
+        "01:12.1:b.2::1",
+        "01:12.1:d.2::1"
+      ],
+      "standard_keys": [
+        "01:12.1:c.1::1",
+        "01:12.1:b.1::1",
+        "01:12.1:a::1",
+        "01:12.1:b.2::1",
+        "01:12.1:d.2::1"
+      ],
+      "results": {
+        "chronos": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 5.47,
+          "clause_keys": [
+            "01:12.1:c.1::1",
+            "01:12.1:b.1::1",
+            "01:12.1:a::1",
+            "01:12.1:b.2::1",
+            "01:12.1:d.2::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "standard": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 5.53,
+          "clause_keys": [
+            "01:12.1:c.1::1",
+            "01:12.1:b.1::1",
+            "01:12.1:a::1",
+            "01:12.1:b.2::1",
+            "01:12.1:d.2::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "post_filter": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 3.91,
+          "clause_keys": [
+            "01:12.1:c.1::1",
+            "01:12.1:b.1::1",
+            "01:12.1:a::1",
+            "01:12.1:b.2::1",
+            "01:12.1:d.2::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "soft_rerank": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 5.03,
+          "clause_keys": [
+            "01:12.1:c.1::1",
+            "01:12.1:b.1::1",
+            "01:12.1:a::1",
+            "01:12.1:b.2::1",
+            "01:12.1:d.2::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "gen_old_01:12.1:c.1::1_2015-12-18",
+      "as_of": "2015-12-19",
+      "query": "Whenever determined the Director Federal Register public interest",
+      "chronos_hits": 5,
+      "standard_hits": 5,
+      "chronos_hallucination_rate": 0.0,
+      "standard_hallucination_rate": 0.2,
+      "chronos_precision_at_k": 0.2,
+      "standard_precision_at_k": 0.2,
+      "chronos_keys": [
+        "01:12.1:c.1::1",
+        "01:12.1:a.5::1",
+        "01:12.1:a.4::1",
+        "01:12.1:a.1::1",
+        "01:12.1:a.2::1"
+      ],
+      "standard_keys": [
+        "01:12.1:e.1::1",
+        "01:12.1:c.1::1",
+        "01:12.1:a.5::1",
+        "01:12.1:a.4::1",
+        "01:12.1:a.3::1"
+      ],
+      "results": {
+        "chronos": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 3.11,
+          "clause_keys": [
+            "01:12.1:c.1::1",
+            "01:12.1:a.5::1",
+            "01:12.1:a.4::1",
+            "01:12.1:a.1::1",
+            "01:12.1:a.2::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "standard": {
+          "hits": 5,
+          "leakage_rate": 0.2,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 0.5,
+          "valid_hits_returned": 4.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 3.31,
+          "clause_keys": [
+            "01:12.1:e.1::1",
+            "01:12.1:c.1::1",
+            "01:12.1:a.5::1",
+            "01:12.1:a.4::1",
+            "01:12.1:a.3::1"
+          ],
+          "valid_on_as_of": [
+            false,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "post_filter": {
+          "hits": 4,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 4.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.25,
+          "latency_ms": 3.23,
+          "clause_keys": [
+            "01:12.1:c.1::1",
+            "01:12.1:a.5::1",
+            "01:12.1:a.4::1",
+            "01:12.1:a.3::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "soft_rerank": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 4.54,
+          "clause_keys": [
+            "01:12.1:c.1::1",
+            "01:12.1:a.5::1",
+            "01:12.1:a.4::1",
+            "01:12.1:a.2::1",
+            "01:12.1:a.3::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "gen_new_01:12.1:c.2::1_2022-05-04",
+      "as_of": "2022-05-05",
+      "query": "www federalregister gov and",
+      "chronos_hits": 5,
+      "standard_hits": 5,
+      "chronos_hallucination_rate": 0.0,
+      "standard_hallucination_rate": 0.0,
+      "chronos_precision_at_k": 0.2,
+      "standard_precision_at_k": 0.0,
+      "chronos_keys": [
+        "01:12.1:a::1",
+        "01:12.1:b.1::1",
+        "01:12.1:b.2.ii::1",
+        "01:12.1:c.1::1",
+        "01:12.1:c.2::1"
+      ],
+      "standard_keys": [
+        "01:12.1:b.1::1",
+        "01:12.1:b.2.ii::1",
+        "01:12.1:c.1::1",
+        "01:12.1:a::1",
+        "01:12.1:d.2::1"
+      ],
+      "results": {
+        "chronos": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 0.2,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 4.43,
+          "clause_keys": [
+            "01:12.1:a::1",
+            "01:12.1:b.1::1",
+            "01:12.1:b.2.ii::1",
+            "01:12.1:c.1::1",
+            "01:12.1:c.2::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "standard": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 0.0,
+          "reciprocal_rank": 0.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.0,
+          "latency_ms": 5.06,
+          "clause_keys": [
+            "01:12.1:b.1::1",
+            "01:12.1:b.2.ii::1",
+            "01:12.1:c.1::1",
+            "01:12.1:a::1",
+            "01:12.1:d.2::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "post_filter": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 0.0,
+          "reciprocal_rank": 0.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.0,
+          "latency_ms": 3.93,
+          "clause_keys": [
+            "01:12.1:b.1::1",
+            "01:12.1:b.2.ii::1",
+            "01:12.1:c.1::1",
+            "01:12.1:a::1",
+            "01:12.1:d.2::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "soft_rerank": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 4.16,
+          "clause_keys": [
+            "01:12.1:c.2::1",
+            "01:12.1:e.3::1",
+            "01:12.1:c.1::1",
+            "01:12.1:g::1",
+            "01:12.1:a::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "gen_old_01:12.1:c.2::1_2015-12-18",
+      "as_of": "2015-12-19",
+      "query": "Advance arrangements for this service must made with",
+      "chronos_hits": 5,
+      "standard_hits": 5,
+      "chronos_hallucination_rate": 0.0,
+      "standard_hallucination_rate": 0.6,
+      "chronos_precision_at_k": 0.2,
+      "standard_precision_at_k": 0.2,
+      "chronos_keys": [
+        "01:12.1:c.2::1",
+        "01:12.1:b.2::1",
+        "01:12.1:a::1",
+        "01:12.1:a.1::1",
+        "01:12.1:a.2::1"
+      ],
+      "standard_keys": [
+        "01:12.1:e.2::1",
+        "01:12.1:c.2::1",
+        "01:12.1:d.2::1",
+        "01:12.1:b.2::1",
+        "01:12.1:e.3::1"
+      ],
+      "results": {
+        "chronos": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 3.0,
+          "clause_keys": [
+            "01:12.1:c.2::1",
+            "01:12.1:b.2::1",
+            "01:12.1:a::1",
+            "01:12.1:a.1::1",
+            "01:12.1:a.2::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "standard": {
+          "hits": 5,
+          "leakage_rate": 0.6,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 0.5,
+          "valid_hits_returned": 2.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 3.06,
+          "clause_keys": [
+            "01:12.1:e.2::1",
+            "01:12.1:c.2::1",
+            "01:12.1:d.2::1",
+            "01:12.1:b.2::1",
+            "01:12.1:e.3::1"
+          ],
+          "valid_on_as_of": [
+            false,
+            true,
+            false,
+            true,
+            false
+          ]
+        },
+        "post_filter": {
+          "hits": 2,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 2.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.5,
+          "latency_ms": 3.26,
+          "clause_keys": [
+            "01:12.1:c.2::1",
+            "01:12.1:b.2::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true
+          ]
+        },
+        "soft_rerank": {
+          "hits": 5,
+          "leakage_rate": 0.2,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 4.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 4.81,
+          "clause_keys": [
+            "01:12.1:c.2::1",
+            "01:12.1:b.2::1",
+            "01:12.1:e.2::1",
+            "01:12.1:b::1",
+            "01:12.1:e::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            false,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "gen_new_01:12.1:c.3::1_2022-05-04",
+      "as_of": "2022-05-05",
+      "query": "front matter Federal Register which text that precedes",
+      "chronos_hits": 5,
+      "standard_hits": 5,
+      "chronos_hallucination_rate": 0.0,
+      "standard_hallucination_rate": 0.4,
+      "chronos_precision_at_k": 0.2,
+      "standard_precision_at_k": 0.2,
+      "chronos_keys": [
+        "01:12.1:c.3::1",
+        "01:12.1:g::1",
+        "01:12.1:e.1::1",
+        "01:12.1:a::1",
+        "01:12.1:b::1"
+      ],
+      "standard_keys": [
+        "01:12.1:c.3::1",
+        "01:12.1:g::1",
+        "01:12.1:e::1",
+        "01:12.1:a.5::1",
+        "01:12.1:e.1::1"
+      ],
+      "results": {
+        "chronos": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 2.9,
+          "clause_keys": [
+            "01:12.1:c.3::1",
+            "01:12.1:g::1",
+            "01:12.1:e.1::1",
+            "01:12.1:a::1",
+            "01:12.1:b::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "standard": {
+          "hits": 5,
+          "leakage_rate": 0.4,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 3.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 3.11,
+          "clause_keys": [
+            "01:12.1:c.3::1",
+            "01:12.1:g::1",
+            "01:12.1:e::1",
+            "01:12.1:a.5::1",
+            "01:12.1:e.1::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            false,
+            false,
+            true
+          ]
+        },
+        "post_filter": {
+          "hits": 3,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 3.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.3333333333333333,
+          "latency_ms": 2.99,
+          "clause_keys": [
+            "01:12.1:c.3::1",
+            "01:12.1:g::1",
+            "01:12.1:e.1::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true
+          ]
+        },
+        "soft_rerank": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 4.18,
+          "clause_keys": [
+            "01:12.1:c.3::1",
+            "01:12.1:g::1",
+            "01:12.1:e.1::1",
+            "01:12.1:e.2::1",
+            "01:12.1:a::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "gen_old_01:12.1:c.3::1_2015-12-18",
+      "as_of": "2015-12-19",
+      "query": "Any agency may request overrun such separate part",
+      "chronos_hits": 5,
+      "standard_hits": 5,
+      "chronos_hallucination_rate": 0.0,
+      "standard_hallucination_rate": 0.6,
+      "chronos_precision_at_k": 0.2,
+      "standard_precision_at_k": 0.2,
+      "chronos_keys": [
+        "01:12.1:c.3::1",
+        "01:12.1:b.1::1",
+        "01:12.1:c.1::1",
+        "01:12.1:c::1",
+        "01:12.1:a.5::1"
+      ],
+      "standard_keys": [
+        "01:12.1:e.3::1",
+        "01:12.1:c.3::1",
+        "01:12.1:d.1::1",
+        "01:12.1:b.1::1",
+        "01:12.1:e.1::1"
+      ],
+      "results": {
+        "chronos": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 4.14,
+          "clause_keys": [
+            "01:12.1:c.3::1",
+            "01:12.1:b.1::1",
+            "01:12.1:c.1::1",
+            "01:12.1:c::1",
+            "01:12.1:a.5::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "standard": {
+          "hits": 5,
+          "leakage_rate": 0.6,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 0.5,
+          "valid_hits_returned": 2.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 4.61,
+          "clause_keys": [
+            "01:12.1:e.3::1",
+            "01:12.1:c.3::1",
+            "01:12.1:d.1::1",
+            "01:12.1:b.1::1",
+            "01:12.1:e.1::1"
+          ],
+          "valid_on_as_of": [
+            false,
+            true,
+            false,
+            true,
+            false
+          ]
+        },
+        "post_filter": {
+          "hits": 2,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 2.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.5,
+          "latency_ms": 3.92,
+          "clause_keys": [
+            "01:12.1:c.3::1",
+            "01:12.1:b.1::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true
+          ]
+        },
+        "soft_rerank": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 4.58,
+          "clause_keys": [
+            "01:12.1:c.3::1",
+            "01:12.1:b.1::1",
+            "01:12.1:c.1::1",
+            "01:12.1:c::1",
+            "01:12.1:a.5::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "gen_new_01:12.1:d::1_2022-05-04",
+      "as_of": "2022-05-05",
+      "query": "Requisitions quantity overruns issues are available follows",
+      "chronos_hits": 5,
+      "standard_hits": 5,
+      "chronos_hallucination_rate": 0.0,
+      "standard_hallucination_rate": 0.4,
+      "chronos_precision_at_k": 0.2,
+      "standard_precision_at_k": 0.2,
+      "chronos_keys": [
+        "01:12.1:d::1",
+        "01:12.1:e::1",
+        "01:12.1:d.1::1",
+        "01:12.1:c::1",
+        "01:12.1:a::1"
+      ],
+      "standard_keys": [
+        "01:12.1:d::1",
+        "01:12.1:b::1",
+        "01:12.1:e::1",
+        "01:12.1:c::1",
+        "01:12.1:d.1::1"
+      ],
+      "results": {
+        "chronos": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 3.46,
+          "clause_keys": [
+            "01:12.1:d::1",
+            "01:12.1:e::1",
+            "01:12.1:d.1::1",
+            "01:12.1:c::1",
+            "01:12.1:a::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "standard": {
+          "hits": 5,
+          "leakage_rate": 0.4,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 3.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 3.47,
+          "clause_keys": [
+            "01:12.1:d::1",
+            "01:12.1:b::1",
+            "01:12.1:e::1",
+            "01:12.1:c::1",
+            "01:12.1:d.1::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            false,
+            true,
+            false,
+            true
+          ]
+        },
+        "post_filter": {
+          "hits": 3,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 3.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.3333333333333333,
+          "latency_ms": 3.88,
+          "clause_keys": [
+            "01:12.1:d::1",
+            "01:12.1:e::1",
+            "01:12.1:d.1::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true
+          ]
+        },
+        "soft_rerank": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 4.99,
+          "clause_keys": [
+            "01:12.1:d::1",
+            "01:12.1:e::1",
+            "01:12.1:d.1::1",
+            "01:12.1:c::1",
+            "01:12.1:a::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "gen_old_01:12.1:d::1_2015-12-18",
+      "as_of": "2015-12-19",
+      "query": "may order limited quantities extra copies issue Federal",
+      "chronos_hits": 5,
+      "standard_hits": 5,
+      "chronos_hallucination_rate": 0.0,
+      "standard_hallucination_rate": 0.4,
+      "chronos_precision_at_k": 0.2,
+      "standard_precision_at_k": 0.2,
+      "chronos_keys": [
+        "01:12.1:d::1",
+        "01:12.1:b.1::1",
+        "01:12.1:a.1::1",
+        "01:12.1:e::1",
+        "01:12.1:a::1"
+      ],
+      "standard_keys": [
+        "01:12.1:f::1",
+        "01:12.1:d::1",
+        "01:12.1:d.1::1",
+        "01:12.1:b.1::1",
+        "01:12.1:a.1::1"
+      ],
+      "results": {
+        "chronos": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 3.11,
+          "clause_keys": [
+            "01:12.1:d::1",
+            "01:12.1:b.1::1",
+            "01:12.1:a.1::1",
+            "01:12.1:e::1",
+            "01:12.1:a::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "standard": {
+          "hits": 5,
+          "leakage_rate": 0.4,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 0.5,
+          "valid_hits_returned": 3.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 3.26,
+          "clause_keys": [
+            "01:12.1:f::1",
+            "01:12.1:d::1",
+            "01:12.1:d.1::1",
+            "01:12.1:b.1::1",
+            "01:12.1:a.1::1"
+          ],
+          "valid_on_as_of": [
+            false,
+            true,
+            false,
+            true,
+            true
+          ]
+        },
+        "post_filter": {
+          "hits": 3,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 3.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.3333333333333333,
+          "latency_ms": 3.47,
+          "clause_keys": [
+            "01:12.1:d::1",
+            "01:12.1:b.1::1",
+            "01:12.1:a.1::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true
+          ]
+        },
+        "soft_rerank": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 5.01,
+          "clause_keys": [
+            "01:12.1:d::1",
+            "01:12.1:b.1::1",
+            "01:12.1:a.1::1",
+            "01:12.1:e::1",
+            "01:12.1:a::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "gen_new_01:12.1:e::1_2022-05-04",
+      "as_of": "2022-05-05",
+      "query": "Requisitions for quantity overruns separate part issues paid",
+      "chronos_hits": 5,
+      "standard_hits": 5,
+      "chronos_hallucination_rate": 0.0,
+      "standard_hallucination_rate": 0.4,
+      "chronos_precision_at_k": 0.2,
+      "standard_precision_at_k": 0.2,
+      "chronos_keys": [
+        "01:12.1:e::1",
+        "01:12.1:d::1",
+        "01:12.1:e.3::1",
+        "01:12.1:e.1::1",
+        "01:12.1:d.1::1"
+      ],
+      "standard_keys": [
+        "01:12.1:e::1",
+        "01:12.1:c::1",
+        "01:12.1:d::1",
+        "01:12.1:b::1",
+        "01:12.1:e.3::1"
+      ],
+      "results": {
+        "chronos": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 3.09,
+          "clause_keys": [
+            "01:12.1:e::1",
+            "01:12.1:d::1",
+            "01:12.1:e.3::1",
+            "01:12.1:e.1::1",
+            "01:12.1:d.1::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "standard": {
+          "hits": 5,
+          "leakage_rate": 0.4,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 3.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 3.17,
+          "clause_keys": [
+            "01:12.1:e::1",
+            "01:12.1:c::1",
+            "01:12.1:d::1",
+            "01:12.1:b::1",
+            "01:12.1:e.3::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            false,
+            true,
+            false,
+            true
+          ]
+        },
+        "post_filter": {
+          "hits": 3,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 3.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.3333333333333333,
+          "latency_ms": 3.34,
+          "clause_keys": [
+            "01:12.1:e::1",
+            "01:12.1:d::1",
+            "01:12.1:e.3::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true
+          ]
+        },
+        "soft_rerank": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 4.22,
+          "clause_keys": [
+            "01:12.1:e::1",
+            "01:12.1:d::1",
+            "01:12.1:e.3::1",
+            "01:12.1:e.1::1",
+            "01:12.1:d.1::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "gen_old_01:12.1:e::1_2015-12-18",
+      "as_of": "2015-12-19",
+      "query": "Copies Federal Register Index and LSA List CFR",
+      "chronos_hits": 5,
+      "standard_hits": 5,
+      "chronos_hallucination_rate": 0.0,
+      "standard_hallucination_rate": 0.4,
+      "chronos_precision_at_k": 0.2,
+      "standard_precision_at_k": 0.2,
+      "chronos_keys": [
+        "01:12.1:e::1",
+        "01:12.1:a::1",
+        "01:12.1:a.5::1",
+        "01:12.1:d::1",
+        "01:12.1:c.1::1"
+      ],
+      "standard_keys": [
+        "01:12.1:g::1",
+        "01:12.1:e::1",
+        "01:12.1:a::1",
+        "01:12.1:a.5::1",
+        "01:12.1:f::1"
+      ],
+      "results": {
+        "chronos": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 3.34,
+          "clause_keys": [
+            "01:12.1:e::1",
+            "01:12.1:a::1",
+            "01:12.1:a.5::1",
+            "01:12.1:d::1",
+            "01:12.1:c.1::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "standard": {
+          "hits": 5,
+          "leakage_rate": 0.4,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 0.5,
+          "valid_hits_returned": 3.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 3.32,
+          "clause_keys": [
+            "01:12.1:g::1",
+            "01:12.1:e::1",
+            "01:12.1:a::1",
+            "01:12.1:a.5::1",
+            "01:12.1:f::1"
+          ],
+          "valid_on_as_of": [
+            false,
+            true,
+            true,
+            true,
+            false
+          ]
+        },
+        "post_filter": {
+          "hits": 3,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 3.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.3333333333333333,
+          "latency_ms": 3.15,
+          "clause_keys": [
+            "01:12.1:e::1",
+            "01:12.1:a::1",
+            "01:12.1:a.5::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true
+          ]
+        },
+        "soft_rerank": {
+          "hits": 5,
+          "leakage_rate": 0.0,
+          "hit_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "valid_hits_returned": 5.0,
+          "wrong_era_rate": 0.0,
+          "key_precision_at_k": 0.2,
+          "latency_ms": 4.59,
+          "clause_keys": [
+            "01:12.1:e::1",
+            "01:12.1:a::1",
+            "01:12.1:a.5::1",
+            "01:12.1:d::1",
+            "01:12.1:c.1::1"
+          ],
+          "valid_on_as_of": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    }
+  ]
+}

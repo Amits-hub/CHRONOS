@@ -1,0 +1,4 @@
+
+SPLIT candidates (one deleted section -> >=2 sections): 0
+
+MERGE candidates (>=2 deleted sections -> one section): 0

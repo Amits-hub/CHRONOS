@@ -1,0 +1,127 @@
+
+==============================================================================
+B6  CLAUSE LENGTH IN WHITESPACE TOKENS -- ALL CLAUSES AT HEAD (working tree)
+==============================================================================
+
+  [defs_scope=ON ]
+    title 01  n=1596    min 1  p25 17  median 29  p75 51  p95 108  p99 164  max 255  mean 39.4
+    title 17  n=52563   min 1  p25 16  median 30  p75 54  p95 115  p99 186  max 935  mean 41.2
+    title 34  n=38553   min 1  p25 12  median 22  p75 37  p95 73  p99 116  max 657  mean 28.5
+    ALL       n=92712   min 1  p25 14  median 26  p75 47  p95 99  p99 164  max 935  mean 35.9
+
+  [defs_scope=OFF]
+    title 01  n=1596    min 1  p25 17  median 29  p75 51  p95 108  p99 164  max 255  mean 39.4
+    title 17  n=52563   min 1  p25 16  median 30  p75 54  p95 115  p99 186  max 935  mean 41.2
+    title 34  n=38553   min 1  p25 12  median 22  p75 37  p95 73  p99 116  max 657  mean 28.5
+    ALL       n=92712   min 1  p25 14  median 26  p75 47  p95 99  p99 164  max 935  mean 35.9
+
+  max reconstructed depth (levels): t01 on=4/off=4  t17 on=8/off=28  t34 on=9/off=18
+
+  CLAUSES PER SECTION FILE AT HEAD (defs_scope=ON)
+    title 01  files=288    min 0  p25 1  median 3  p75 7  p95 19  p99 37  max 49  mean 5.5
+    title 17  files=3519   min 0  p25 1  median 5  p75 16  p95 59  p99 128  max 695  mean 14.9
+    title 34  files=3243   min 0  p25 2  median 6  p75 13  p95 41  p99 89  max 503  mean 11.9
+    ALL       files=7050   min 0  p25 2  median 5  p75 14  p95 50  p99 108  max 695  mean 13.2
+    total clauses at HEAD across 3 titles: 92712
+
+  reconstruction confidence (ambiguous placements, defs_scope=ON):
+    title 01: 77/1596 ambiguous = 4.82%
+    title 17: 6710/52563 ambiguous = 12.77%
+    title 34: 4676/38553 ambiguous = 12.13%
+
+==============================================================================
+D9  ENCODING CENSUS
+==============================================================================
+  files                                 7050  100.00%
+  strict utf-8 OK                       7050  100.00%
+  no trailing newline                   7050  100.00%
+  contains CRLF                         6705  95.11%
+
+  non-ASCII codepoints present (count, codepoint, name):
+       24928  U+00A7  SECTION SIGN                             '§'
+        6462  U+2014  EM DASH                                  '—'
+        3733  U+201C  LEFT DOUBLE QUOTATION MARK               '“'
+        3688  U+201D  RIGHT DOUBLE QUOTATION MARK              '”'
+          45  U+2022  BULLET                                   '•'
+          39  U+00D7  MULTIPLICATION SIGN                      '×'
+          21  U+2212  MINUS SIGN                               '−'
+          12  U+00F3  LATIN SMALL LETTER O WITH ACUTE          'ó'
+           9  U+00B1  PLUS-MINUS SIGN                          '±'
+           6  U+2264  LESS-THAN OR EQUAL TO                    '≤'
+           2  U+20AC  EURO SIGN                                '€'
+           2  U+2018  LEFT SINGLE QUOTATION MARK               '‘'
+           2  U+2019  RIGHT SINGLE QUOTATION MARK              '’'
+           2  U+2033  DOUBLE PRIME                             '″'
+           2  U+2044  FRACTION SLASH                           '⁄'
+           1  U+25A1  WHITE SQUARE                             '□'
+           1  U+00AE  REGISTERED SIGN                          '®'
+           1  U+00F7  DIVISION SIGN                            '÷'
+           1  U+00B0  DEGREE SIGN                              '°'
+  distinct non-ASCII codepoints: 19
+
+==============================================================================
+D9  FILE SIZE CENSUS (bytes at HEAD)
+==============================================================================
+  title 01  min 26  p25 367  median 762  p75 1861  p95 4976  p99 10935  max 21024  mean 1493.5
+  title 17  min 25  p25 656  median 1650  p75 4424  p95 16593  p99 36529  max 189013  mean 4303.1
+  title 34  min 26  p25 520  median 1095  p75 2415  p95 8129  p99 19452  max 139670  mean 2339.4
+  ALL       min 25  p25 564  median 1281  p75 3236  p95 12595  p99 29133  max 189013  mean 3285.0
+  total bytes: 23,159,463
+
+  10 largest files:
+      189,013  ecfr/title-17-Commodity-Securities-Exchanges/chapter-II-Securities-Exchange-Commission/part-229-Standard-Instructions-Filing-Forms-Under-Securities-Act-1933-Securities-Exchange-Act-1934-Energy-Policy-Conservation-Act-1975Regulation-SK/subpart-229.400-Management-Certain-Security-Holders/section-229.402.md
+      150,842  ecfr/title-17-Commodity-Securities-Exchanges/chapter-II-Securities-Exchange-Commission/part-240-General-Rules-Regulations-Securities-Exchange-Act-1934/subpart-A-Rules-Regulations-Under-Securities-Exchange-Act-1934/subjectgroup-ECFR8c9733e13b955d6-Regulation-14A-Solicitation-Proxies/section-240.14a-101.md
+      139,670  ecfr/title-34-Education/subtitle-B-Regulations-Offices-Department-Education/chapter-VI-Office-Postsecondary-Education-Department-Education/part-682-Federal-Family-Education-Loan-FFEL-Program/subpart-D-Administration-Federal-Family-Education-Loan-Programs-Guaranty-Agency/section-682.402.md
+      128,102  ecfr/title-17-Commodity-Securities-Exchanges/chapter-I-Commodity-Futures-Trading-Commission/part-1-General-Regulations-Under-Commodity-Exchange-Act/subjectgroup-ECFR893b3e8e94c8047-Definitions/section-1.3.md
+      114,157  ecfr/title-17-Commodity-Securities-Exchanges/chapter-II-Securities-Exchange-Commission/part-229-Standard-Instructions-Filing-Forms-Under-Securities-Act-1933-Securities-Exchange-Act-1934-Energy-Policy-Conservation-Act-1975Regulation-SK/subpart-229.600-Exhibits/section-229.601.md
+      112,772  ecfr/title-17-Commodity-Securities-Exchanges/chapter-II-Securities-Exchange-Commission/part-240-General-Rules-Regulations-Securities-Exchange-Act-1934/subpart-A-Rules-Regulations-Under-Securities-Exchange-Act-1934/subjectgroup-ECFR541343e5c1fa459-Rules-Relating-OvertheCounter-Markets/section-240.15c3-1.md
+      107,829  ecfr/title-17-Commodity-Securities-Exchanges/chapter-II-Securities-Exchange-Commission/part-229-Standard-Instructions-Filing-Forms-Under-Securities-Act-1933-Securities-Exchange-Act-1934-Energy-Policy-Conservation-Act-1975Regulation-SK/subpart-229.1100-AssetBacked-Securities-Regulation-AB/section-229.1125.md
+      107,657  ecfr/title-17-Commodity-Securities-Exchanges/chapter-I-Commodity-Futures-Trading-Commission/part-1-General-Regulations-Under-Commodity-Exchange-Act/subjectgroup-ECFR812208927193be3-Minimum-Financial-Related-Reporting-Requirements/section-1.17.md
+       84,752  ecfr/title-17-Commodity-Securities-Exchanges/chapter-II-Securities-Exchange-Commission/part-240-General-Rules-Regulations-Securities-Exchange-Act-1934/subpart-A-Rules-Regulations-Under-Securities-Exchange-Act-1934/subjectgroup-ECFR541343e5c1fa459-Rules-Relating-OvertheCounter-Markets/section-240.15c3-3b.md
+       72,037  ecfr/title-17-Commodity-Securities-Exchanges/chapter-II-Securities-Exchange-Commission/part-240-General-Rules-Regulations-Securities-Exchange-Act-1934/subpart-A-Rules-Regulations-Under-Securities-Exchange-Act-1934/subjectgroup-ECFR541343e5c1fa459-Rules-Relating-OvertheCounter-Markets/section-240.15c3-3.md
+
+==============================================================================
+D9  PARSING HAZARDS (files affected, of 7050 files at HEAD)
+==============================================================================
+    2554    36.23%  escaped-bracket citation footer
+    1799    25.52%  (Authority:) / Cross Reference paragraph
+    1331    18.88%  heading looks like a RANGE
+     994    14.10%  mid-line sub-enumerator after italic caption
+      93     1.32%  contains a markdown table
+      23     0.33%  references an image / figure
+      15     0.21%  filename contains a space
+       3     0.04%  MORE THAN ONE section heading in file
+
+==============================================================================
+D8  FILE-REVISION COUNT (from git log --name-status -M, commit metadata)
+==============================================================================
+
+  title 01:
+    A (added)                         311
+    M (modified)                      235
+    R100 pure rename                    0
+    R<100 rename+content                9
+    D (deleted)                        23
+    => CONTENT-BEARING versions       555
+
+  title 17:
+    A (added)                        3630
+    M (modified)                    19003
+    R100 pure rename                  969
+    R<100 rename+content               16
+    D (deleted)                       111
+    => CONTENT-BEARING versions     22649
+
+  title 34:
+    A (added)                        4048
+    M (modified)                     4573
+    R100 pure rename                  261
+    R<100 rename+content               81
+    D (deleted)                       805
+    => CONTENT-BEARING versions      8702
+
+  ALL 3 TITLES content-bearing file-versions: 31906
+  clauses per file at HEAD: mean 13.15, median 5
+  => chunk-versions (mean product)   = 31906 x 13.15 = 419,584
+  => chunk-versions (median product) = 31906 x 5 = 159,530
+  (HEAD clause-per-file multiplier; see report caveat)
